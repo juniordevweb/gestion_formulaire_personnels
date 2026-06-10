@@ -1,0 +1,91 @@
+[{
+  "_id": {
+    "$oid": "69d6509a3b0139d9a10df0e8"
+  },
+  "idCategorie": 1,
+  "typeCategorie": "Référent numérique",
+  "updated_at": {
+    "$date": "2026-04-08T12:56:58.968Z"
+  },
+  "created_at": {
+    "$date": "2026-04-08T12:56:58.968Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6509a3b0139d9a10df0e9"
+  },
+  "idCategorie": 2,
+  "typeCategorie": "Chef établissement",
+  "updated_at": {
+    "$date": "2026-04-08T12:56:58.973Z"
+  },
+  "created_at": {
+    "$date": "2026-04-08T12:56:58.973Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6509a3b0139d9a10df0ea"
+  },
+  "idCategorie": 3,
+  "typeCategorie": "Correspondant numérique",
+  "updated_at": {
+    "$date": "2026-04-08T12:56:58.975Z"
+  },
+  "created_at": {
+    "$date": "2026-04-08T12:56:58.975Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6509a3b0139d9a10df0eb"
+  },
+  "idCategorie": 4,
+  "typeCategorie": "IAN",
+  "updated_at": {
+    "$date": "2026-04-08T12:56:58.975Z"
+  },
+  "created_at": {
+    "$date": "2026-04-08T12:56:58.975Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6509a3b0139d9a10df0ec"
+  },
+  "idCategorie": 5,
+  "typeCategorie": "Inspecteur",
+  "updated_at": {
+    "$date": "2026-04-08T12:56:58.976Z"
+  },
+  "created_at": {
+    "$date": "2026-04-08T12:56:58.976Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6509a3b0139d9a10df0ed"
+  },
+  "idCategorie": 6,
+  "typeCategorie": "MAN",
+  "updated_at": {
+    "$date": "2026-04-08T12:56:58.977Z"
+  },
+  "created_at": {
+    "$date": "2026-04-08T12:56:58.977Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6509a3b0139d9a10df0ee"
+  },
+  "idCategorie": 7,
+  "typeCategorie": "Personnel administratif",
+  "updated_at": {
+    "$date": "2026-04-08T12:56:58.978Z"
+  },
+  "created_at": {
+    "$date": "2026-04-08T12:56:58.978Z"
+  }
+}]
